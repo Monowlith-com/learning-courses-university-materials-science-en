@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Diffuse interface and grid resolution</title><desc id="desc">Position (relative length). Normalized concentration. Continuous model profile. Coarse samples. Schematic · For comparison of mechanisms</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Diffuse interface and grid resolution</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−5</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.031</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−3</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.181</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−1</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.394</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1</text>
+<text x="133" y="264.59999999999997" font-size="18" fill="#17233a" text-anchor="end" >0.606</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >3</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >0.819</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >5</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.03</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Position (relative length)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Normalized concentration</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,420.43 163.30,420.42 172.45,420.42 181.60,420.41 190.75,420.40 199.90,420.39 209.05,420.38 218.20,420.36 227.35,420.33 236.50,420.30 245.65,420.26 254.80,420.21 263.95,420.14 273.10,420.05 282.25,419.94 291.40,419.80 300.55,419.61 309.70,419.38 318.85,419.08 328.00,418.69 337.15,418.20 346.30,417.57 355.45,416.76 364.60,415.73 373.75,414.43 382.90,412.77 392.05,410.67 401.20,408.02 410.35,404.71 419.50,400.58 428.65,395.47 437.80,389.23 446.95,381.67 456.10,372.67 465.25,362.12 474.40,350.01 483.55,336.42 492.70,321.57 501.85,305.78 511.00,289.50 520.15,273.22 529.30,257.43 538.45,242.58 547.60,228.99 556.75,216.88 565.90,206.33 575.05,197.33 584.20,189.77 593.35,183.53 602.50,178.42 611.65,174.29 620.80,170.98 629.95,168.33 639.10,166.23 648.25,164.57 657.40,163.27 666.55,162.24 675.70,161.43 684.85,160.80 694.00,160.31 703.15,159.92 712.30,159.62 721.45,159.39 730.60,159.20 739.75,159.06 748.90,158.95 758.05,158.86 767.20,158.79 776.35,158.74 785.50,158.70 794.65,158.67 803.80,158.64 812.95,158.62 822.10,158.61 831.25,158.60 840.40,158.59 849.55,158.58 858.70,158.58 867.85,158.57 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Continuous model profile</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="145.00,420.43 291.40,419.80 437.80,389.23 584.20,189.77 730.60,159.20 877.00,158.57"/>
+<circle cx="145.00" cy="420.43" r="4.5" fill="#a34224"/>
+<circle cx="291.40" cy="419.80" r="4.5" fill="#a34224"/>
+<circle cx="437.80" cy="389.23" r="4.5" fill="#a34224"/>
+<circle cx="584.20" cy="189.77" r="4.5" fill="#a34224"/>
+<circle cx="730.60" cy="159.20" r="4.5" fill="#a34224"/>
+<circle cx="877.00" cy="158.57" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Coarse samples</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Schematic · For comparison of mechanisms</text>
+</g></svg>

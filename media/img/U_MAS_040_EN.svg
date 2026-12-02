@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Load sharing between two elements in parallel</title><desc id="desc">Modulus of element 1 (GPa). Force share of element 1 (%). Element 2: 20 GPa. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Load sharing between two elements in parallel</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−7.71</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >24</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >12.5</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >48</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >32.7</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >72</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >53</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >96</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >73.2</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >120</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >93.4</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Modulus of element 1 (GPa)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Force share of element 1 (%)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,399.12 163.30,380.58 172.45,364.32 181.60,349.93 190.75,337.11 199.90,325.62 209.05,315.26 218.20,305.87 227.35,297.32 236.50,289.50 245.65,282.33 254.80,275.72 263.95,269.61 273.10,263.95 282.25,258.69 291.40,253.79 300.55,249.21 309.70,244.93 318.85,240.91 328.00,237.13 337.15,233.57 346.30,230.21 355.45,227.04 364.60,224.03 373.75,221.19 382.90,218.49 392.05,215.92 401.20,213.47 410.35,211.15 419.50,208.93 428.65,206.81 437.80,204.78 446.95,202.84 456.10,200.98 465.25,199.20 474.40,197.49 483.55,195.85 492.70,194.28 501.85,192.76 511.00,191.30 520.15,189.90 529.30,188.54 538.45,187.23 547.60,185.97 556.75,184.75 565.90,183.58 575.05,182.44 584.20,181.34 593.35,180.27 602.50,179.24 611.65,178.24 620.80,177.27 629.95,176.33 639.10,175.42 648.25,174.54 657.40,173.68 666.55,172.84 675.70,172.03 684.85,171.24 694.00,170.47 703.15,169.72 712.30,169.00 721.45,168.29 730.60,167.60 739.75,166.93 748.90,166.27 758.05,165.63 767.20,165.01 776.35,164.40 785.50,163.81 794.65,163.23 803.80,162.66 812.95,162.11 822.10,161.57 831.25,161.04 840.40,160.52 849.55,160.02 858.70,159.52 867.85,159.04 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Element 2: 20 GPa</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

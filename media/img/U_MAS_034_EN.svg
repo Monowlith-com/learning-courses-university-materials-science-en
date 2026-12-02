@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Angle-dependent attenuation in XPS</title><desc id="desc">Angle from normal (°). Substrate signal I/I₀. 3 nm overlayer. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Angle-dependent attenuation in XPS</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.0168</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >15</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.0352</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >30</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.0871</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >45</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.139</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >60</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.191</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >75</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >0.243</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Angle from normal (°)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Substrate signal I/I₀</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 154.15,158.62 163.30,158.78 172.45,159.05 181.60,159.42 190.75,159.90 199.90,160.49 209.05,161.18 218.20,161.98 227.35,162.89 236.50,163.90 245.65,165.03 254.80,166.26 263.95,167.59 273.10,169.04 282.25,170.59 291.40,172.25 300.55,174.02 309.70,175.90 318.85,177.88 328.00,179.97 337.15,182.18 346.30,184.49 355.45,186.90 364.60,189.43 373.75,192.07 382.90,194.81 392.05,197.67 401.20,200.63 410.35,203.70 419.50,206.87 428.65,210.16 437.80,213.55 446.95,217.05 456.10,220.65 465.25,224.36 474.40,228.17 483.55,232.08 492.70,236.10 501.85,240.22 511.00,244.43 520.15,248.74 529.30,253.15 538.45,257.65 547.60,262.24 556.75,266.91 565.90,271.67 575.05,276.51 584.20,281.42 593.35,286.41 602.50,291.46 611.65,296.57 620.80,301.74 629.95,306.95 639.10,312.21 648.25,317.50 657.40,322.81 666.55,328.13 675.70,333.46 684.85,338.78 694.00,344.08 703.15,349.35 712.30,354.57 721.45,359.73 730.60,364.81 739.75,369.80 748.90,374.67 758.05,379.41 767.20,384.00 776.35,388.42 785.50,392.64 794.65,396.66 803.80,400.44 812.95,403.96 822.10,407.22 831.25,410.19 840.40,412.86 849.55,415.22 858.70,417.27 867.85,419.00 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >3 nm overlayer</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

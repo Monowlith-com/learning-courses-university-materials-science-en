@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Isothermal transformation at n = 2</title><desc id="desc">Time (s). Transformed fraction X. k = 0.01 s⁻¹. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Isothermal transformation at n = 2</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.0893</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >44</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.145</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >88</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.379</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >132</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.613</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >176</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.847</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >220</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.08</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Time (s)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Transformed fraction X</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,420.23 163.30,419.63 172.45,418.64 181.60,417.26 190.75,415.49 199.90,413.34 209.05,410.83 218.20,407.96 227.35,404.75 236.50,401.21 245.65,397.35 254.80,393.20 263.95,388.76 273.10,384.07 282.25,379.13 291.40,373.97 300.55,368.61 309.70,363.07 318.85,357.37 328.00,351.53 337.15,345.58 346.30,339.53 355.45,333.40 364.60,327.22 373.75,321.01 382.90,314.79 392.05,308.57 401.20,302.37 410.35,296.22 419.50,290.12 428.65,284.09 437.80,278.16 446.95,272.32 456.10,266.60 465.25,261.00 474.40,255.53 483.55,250.21 492.70,245.05 501.85,240.04 511.00,235.19 520.15,230.51 529.30,226.01 538.45,221.68 547.60,217.53 556.75,213.56 565.90,209.76 575.05,206.14 584.20,202.70 593.35,199.43 602.50,196.33 611.65,193.40 620.80,190.63 629.95,188.03 639.10,185.57 648.25,183.27 657.40,181.12 666.55,179.10 675.70,177.21 684.85,175.46 694.00,173.83 703.15,172.31 712.30,170.90 721.45,169.60 730.60,168.40 739.75,167.29 748.90,166.27 758.05,165.34 767.20,164.48 776.35,163.69 785.50,162.97 794.65,162.31 803.80,161.72 812.95,161.17 822.10,160.68 831.25,160.23 840.40,159.83 849.55,159.46 858.70,159.13 867.85,158.83 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >k = 0.01 s⁻¹</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

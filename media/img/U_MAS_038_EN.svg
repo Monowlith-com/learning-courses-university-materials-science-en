@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Current–voltage curve and solar-cell operating point</title><desc id="desc">Voltage (V). Delivered current (A). Current–voltage curve. Example operating point. Synthetic teaching data</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="33" fill="#17233a" text-anchor="start" >Current–voltage curve and solar-cell operating point</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.036</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.13</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.0584</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.79999999999995" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.26</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.153</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.39</text>
+<text x="133" y="264.59999999999997" font-size="18" fill="#17233a" text-anchor="end" >0.247</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.5999999999999" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.52</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.342</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.65</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >0.436</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Voltage (V)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Delivered current (A)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 539.15,160.53 685.55,169.70 730.60,184.75 786.91,243.67 831.95,328.78 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Current–voltage curve</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="730.60,184.75"/>
+<circle cx="730.60" cy="184.75" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Example operating point</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Synthetic teaching data</text>
+</g></svg>

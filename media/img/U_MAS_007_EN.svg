@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Energy barrier for a spherical nucleus</title><desc id="desc">Relative radius r/r*. Relative energy ΔG/ΔG*. Total energy. Critical radius. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Energy barrier for a spherical nucleus</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.98</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.33</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >−0.552</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.66</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >−0.123</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.99</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.306</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.32</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >0.735</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.65</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.16</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Relative radius r/r*</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Relative energy ΔG/ΔG*</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,302.71 154.15,302.53 163.30,301.99 172.45,301.12 181.60,299.93 190.75,298.42 199.90,296.63 209.05,294.56 218.20,292.23 227.35,289.65 236.50,286.84 245.65,283.82 254.80,280.59 263.95,277.18 273.10,273.59 282.25,269.86 291.40,265.98 300.55,261.97 309.70,257.86 318.85,253.65 328.00,249.36 337.15,245.01 346.30,240.61 355.45,236.17 364.60,231.72 373.75,227.26 382.90,222.81 392.05,218.39 401.20,214.02 410.35,209.69 419.50,205.45 428.65,201.28 437.80,197.22 446.95,193.28 456.10,189.48 465.25,185.81 474.40,182.32 483.55,179.00 492.70,175.87 501.85,172.96 511.00,170.27 520.15,167.81 529.30,165.61 538.45,163.68 547.60,162.04 556.75,160.69 565.90,159.66 575.05,158.97 584.20,158.61 593.35,158.62 602.50,159.00 611.65,159.77 620.80,160.95 629.95,162.55 639.10,164.59 648.25,167.08 657.40,170.03 666.55,173.47 675.70,177.40 684.85,181.85 694.00,186.82 703.15,192.34 712.30,198.41 721.45,205.06 730.60,212.29 739.75,220.13 748.90,228.59 758.05,237.68 767.20,247.42 776.35,257.82 785.50,268.91 794.65,280.68 803.80,293.17 812.95,306.38 822.10,320.33 831.25,335.04 840.40,350.52 849.55,366.78 858.70,383.84 867.85,401.72 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Total energy</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="588.64,302.71 588.64,158.57"/>
+<circle cx="588.64" cy="302.71" r="4.5" fill="#a34224"/>
+<circle cx="588.64" cy="158.57" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Critical radius</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

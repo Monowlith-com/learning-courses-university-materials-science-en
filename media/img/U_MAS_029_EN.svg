@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Stress intensity and fracture toughness</title><desc id="desc">Crack length a (mm). K (MPa√m). K at constant Y. Model K_IC. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Stress intensity and fracture toughness</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−2.68</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >2</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >4.35</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >4</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >11.4</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >6</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >18.4</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >8</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >25.4</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >10</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >32.5</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Crack length a (mm)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">K (MPa√m)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,391.15 163.30,379.03 172.45,369.72 181.60,361.88 190.75,354.97 199.90,348.72 209.05,342.97 218.20,337.62 227.35,332.60 236.50,327.85 245.65,323.33 254.80,319.01 263.95,314.87 273.10,310.89 282.25,307.04 291.40,303.32 300.55,299.72 309.70,296.22 318.85,292.82 328.00,289.50 337.15,286.27 346.30,283.11 355.45,280.02 364.60,277.00 373.75,274.05 382.90,271.15 392.05,268.30 401.20,265.51 410.35,262.77 419.50,260.07 428.65,257.42 437.80,254.81 446.95,252.25 456.10,249.72 465.25,247.23 474.40,244.77 483.55,242.35 492.70,239.95 501.85,237.60 511.00,235.27 520.15,232.97 529.30,230.69 538.45,228.45 547.60,226.23 556.75,224.03 565.90,221.86 575.05,219.72 584.20,217.59 593.35,215.49 602.50,213.41 611.65,211.35 620.80,209.31 629.95,207.29 639.10,205.29 648.25,203.31 657.40,201.34 666.55,199.39 675.70,197.46 684.85,195.55 694.00,193.65 703.15,191.77 712.30,189.90 721.45,188.05 730.60,186.21 739.75,184.39 748.90,182.58 758.05,180.79 767.20,179.01 776.35,177.24 785.50,175.48 794.65,173.74 803.80,172.01 812.95,170.29 822.10,168.58 831.25,166.88 840.40,165.20 849.55,163.52 858.70,161.86 867.85,160.21 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >K at constant Y</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="145.00,200.58 877.00,200.58"/>
+<circle cx="145.00" cy="200.58" r="4.5" fill="#a34224"/>
+<circle cx="877.00" cy="200.58" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Model K_IC</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

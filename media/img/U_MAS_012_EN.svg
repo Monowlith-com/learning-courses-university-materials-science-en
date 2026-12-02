@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Densification and linear shrinkage</title><desc id="desc">Final relative density (%). Final length / initial length. Start density: 60%. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Densification and linear shrinkage</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >60</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >0.829</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >68</text>
+<text x="133" y="388.19999999999993" font-size="18" fill="#17233a" text-anchor="end" >0.866</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >76</text>
+<text x="133" y="326.3999999999999" font-size="18" fill="#17233a" text-anchor="end" >0.903</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >84</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.94</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >92</text>
+<text x="133" y="202.80000000000004" font-size="18" fill="#17233a" text-anchor="end" >0.977</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >100</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.01</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Final relative density (%)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Final length / initial length</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 154.15,163.19 163.30,167.76 172.45,172.28 181.60,176.75 190.75,181.17 199.90,185.55 209.05,189.88 218.20,194.16 227.35,198.41 236.50,202.60 245.65,206.76 254.80,210.87 263.95,214.94 273.10,218.97 282.25,222.96 291.40,226.91 300.55,230.82 309.70,234.70 318.85,238.54 328.00,242.34 337.15,246.10 346.30,249.83 355.45,253.53 364.60,257.19 373.75,260.81 382.90,264.41 392.05,267.97 401.20,271.50 410.35,274.99 419.50,278.46 428.65,281.89 437.80,285.30 446.95,288.67 456.10,292.02 465.25,295.34 474.40,298.63 483.55,301.89 492.70,305.12 501.85,308.32 511.00,311.50 520.15,314.66 529.30,317.78 538.45,320.88 547.60,323.96 556.75,327.01 565.90,330.04 575.05,333.04 584.20,336.02 593.35,338.97 602.50,341.90 611.65,344.81 620.80,347.70 629.95,350.56 639.10,353.40 648.25,356.22 657.40,359.02 666.55,361.80 675.70,364.56 684.85,367.29 694.00,370.01 703.15,372.70 712.30,375.38 721.45,378.04 730.60,380.67 739.75,383.29 748.90,385.89 758.05,388.47 767.20,391.03 776.35,393.58 785.50,396.11 794.65,398.61 803.80,401.11 812.95,403.58 822.10,406.04 831.25,408.48 840.40,410.90 849.55,413.31 858.70,415.70 867.85,418.07 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Start density: 60%</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

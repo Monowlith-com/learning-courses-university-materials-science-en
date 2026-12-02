@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Solidification time and casting modulus</title><desc id="desc">Casting modulus V/A (cm). Time relative to t at 1 cm. Square-law model. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Solidification time and casting modulus</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.5</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.246</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.40000000000003" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.88</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >1.05</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.80000000000007" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.26</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >2.35</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.64</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >3.66</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6000000000001" y="468" font-size="18" fill="#17233a" text-anchor="middle" >2.02</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >4.96</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >2.4</text>
+<text x="133" y="140.99999999999994" font-size="18" fill="#17233a" text-anchor="end" >6.26</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Casting modulus V/A (cm)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Time relative to t at 1 cm</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,419.28 163.30,418.07 172.45,416.80 181.60,415.49 190.75,414.12 199.90,412.69 209.05,411.22 218.20,409.69 227.35,408.10 236.50,406.46 245.65,404.77 254.80,403.03 263.95,401.23 273.10,399.38 282.25,397.47 291.40,395.51 300.55,393.50 309.70,391.43 318.85,389.31 328.00,387.13 337.15,384.91 346.30,382.63 355.45,380.29 364.60,377.90 373.75,375.46 382.90,372.96 392.05,370.41 401.20,367.81 410.35,365.15 419.50,362.44 428.65,359.68 437.80,356.86 446.95,353.99 456.10,351.07 465.25,348.09 474.40,345.06 483.55,341.97 492.70,338.83 501.85,335.64 511.00,332.39 520.15,329.09 529.30,325.74 538.45,322.33 547.60,318.87 556.75,315.35 565.90,311.79 575.05,308.16 584.20,304.49 593.35,300.76 602.50,296.98 611.65,293.14 620.80,289.25 629.95,285.31 639.10,281.31 648.25,277.26 657.40,273.16 666.55,269.00 675.70,264.79 684.85,260.52 694.00,256.20 703.15,251.83 712.30,247.40 721.45,242.92 730.60,238.39 739.75,233.80 748.90,229.16 758.05,224.47 767.20,219.72 776.35,214.92 785.50,210.07 794.65,205.16 803.80,200.20 812.95,195.18 822.10,190.11 831.25,184.99 840.40,179.81 849.55,174.58 858.70,169.30 867.85,163.96 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Square-law model</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

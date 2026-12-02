@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Validation for unseen materials batches</title><desc id="desc">Identify batches and families. Training folds and baseline. Select parameters internally. Test held-out groups. Validation groups represent the intended application.</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Validation for unseen materials batches</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<rect x="70.0" y="182" width="181.0" height="196" rx="10" fill="#fff" stroke="#145a88" stroke-width="3"/>
+<text x="160.5" y="275.0" font-size="20" fill="#17233a" text-anchor="middle" >Identify batches</text>
+<text x="160.5" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >and families</text>
+<line x1="256.00" y1="280.00" x2="271.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="265.00" y1="274.00" x2="271.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="265.00" y1="286.00" x2="271.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<rect x="275.0" y="182" width="181.0" height="196" rx="10" fill="#fff" stroke="#a34224" stroke-width="3"/>
+<text x="365.5" y="275.0" font-size="21" fill="#17233a" text-anchor="middle" >Training folds</text>
+<text x="365.5" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >and baseline</text>
+<line x1="461.00" y1="280.00" x2="476.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="470.00" y1="274.00" x2="476.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="470.00" y1="286.00" x2="476.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<rect x="480.0" y="182" width="181.0" height="196" rx="10" fill="#fff" stroke="#306742" stroke-width="3"/>
+<text x="570.5" y="275.0" font-size="18" fill="#17233a" text-anchor="middle" >Select parameters</text>
+<text x="570.5" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >internally</text>
+<line x1="666.00" y1="280.00" x2="681.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="675.00" y1="274.00" x2="681.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="675.00" y1="286.00" x2="681.00" y2="280.00" stroke="#17233a" stroke-width="2" />
+<rect x="685.0" y="182" width="181.0" height="196" rx="10" fill="#fff" stroke="#145a88" stroke-width="3"/>
+<text x="775.5" y="275.0" font-size="21" fill="#17233a" text-anchor="middle" >Test held-out</text>
+<text x="775.5" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >groups</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Validation groups represent the intended application.</text>
+</g></svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Tie line in a two-phase field</title><desc id="desc">B concentration (wt. %). Temperature (relative scale). Solubility bounds. Second boundary. Tie line: 20 – 40 – 70. Schematic · For comparison of mechanisms</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Tie line in a two-phase field</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >5</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >0.0244</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >23</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.223</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >41</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.421</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >59</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.619</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >77</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.817</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >95</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.02</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >B concentration (wt. %)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Temperature (relative scale)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 169.40,373.67 218.20,311.32 267.00,264.56 332.07,202.21 389.00,158.57"/>
+<circle cx="145.00" cy="420.43" r="4.5" fill="#145a88"/>
+<circle cx="169.40" cy="373.67" r="4.5" fill="#145a88"/>
+<circle cx="218.20" cy="311.32" r="4.5" fill="#145a88"/>
+<circle cx="267.00" cy="264.56" r="4.5" fill="#145a88"/>
+<circle cx="332.07" cy="202.21" r="4.5" fill="#145a88"/>
+<circle cx="389.00" cy="158.57" r="4.5" fill="#145a88"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Solubility bounds</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="877.00,420.43 811.93,373.67 738.73,311.32 673.67,264.56 633.00,202.21 584.20,158.57"/>
+<circle cx="877.00" cy="420.43" r="4.5" fill="#a34224"/>
+<circle cx="811.93" cy="373.67" r="4.5" fill="#a34224"/>
+<circle cx="738.73" cy="311.32" r="4.5" fill="#a34224"/>
+<circle cx="673.67" cy="264.56" r="4.5" fill="#a34224"/>
+<circle cx="633.00" cy="202.21" r="4.5" fill="#a34224"/>
+<circle cx="584.20" cy="158.57" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Second boundary</text>
+<polyline fill="none" stroke="#306742" stroke-width="4" stroke-linejoin="round" stroke-dasharray="4 7" points="267.00,264.56 429.67,264.56 673.67,264.56"/>
+<circle cx="267.00" cy="264.56" r="4.5" fill="#306742"/>
+<circle cx="429.67" cy="264.56" r="4.5" fill="#306742"/>
+<circle cx="673.67" cy="264.56" r="4.5" fill="#306742"/>
+<line x1="640.00" y1="112.00" x2="670.00" y2="112.00" stroke="#306742" stroke-width="4" stroke-dasharray="4 7"/>
+<text x="676" y="117" font-size="16" fill="#17233a" text-anchor="start" >Tie line: 20 – 40 – 70</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Schematic · For comparison of mechanisms</text>
+</g></svg>

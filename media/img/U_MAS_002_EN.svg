@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Atom count in an fcc unit cell</title><desc id="desc">8 corners × ⅛. 6 faces × ½. 4 atoms per cell. Corners are shared by eight cells. Faces are shared by two.</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Atom count in an fcc unit cell</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<rect x="70.0" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#145a88" stroke-width="3"/>
+<text x="194.66666666666666" y="289.0" font-size="21" fill="#17233a" text-anchor="middle" >8 corners × ⅛</text>
+<line x1="324.33" y1="280.00" x2="339.33" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="333.33" y1="274.00" x2="339.33" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="333.33" y1="286.00" x2="339.33" y2="280.00" stroke="#17233a" stroke-width="2" />
+<rect x="343.3" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#a34224" stroke-width="3"/>
+<text x="468.0" y="289.0" font-size="21" fill="#17233a" text-anchor="middle" >6 faces × ½</text>
+<line x1="597.67" y1="280.00" x2="612.67" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="606.67" y1="274.00" x2="612.67" y2="280.00" stroke="#17233a" stroke-width="2" />
+<line x1="606.67" y1="286.00" x2="612.67" y2="280.00" stroke="#17233a" stroke-width="2" />
+<rect x="616.7" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#306742" stroke-width="3"/>
+<text x="741.3333333333333" y="289.0" font-size="21" fill="#17233a" text-anchor="middle" >4 atoms per cell</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Corners are shared by eight cells. Faces are shared by two.</text>
+</g></svg>

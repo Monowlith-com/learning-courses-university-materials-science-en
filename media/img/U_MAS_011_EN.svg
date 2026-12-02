@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Microstructural examples in iron–carbon</title><desc id="desc">Ferrite · body-centered cubic phase. Pearlite · ferrite plus cementite. Cast iron · account for graphite shape. Comparison of phase, microconstituent and material class.</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Microstructural examples in iron–carbon</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<rect x="70.0" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#145a88" stroke-width="3"/>
+<text x="194.66666666666666" y="275.0" font-size="20" fill="#17233a" text-anchor="middle" >Ferrite · body-centered</text>
+<text x="194.66666666666666" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >cubic phase</text>
+<rect x="343.3" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#a34224" stroke-width="3"/>
+<text x="468.0" y="275.0" font-size="21" fill="#17233a" text-anchor="middle" >Pearlite · ferrite plus</text>
+<text x="468.0" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >cementite</text>
+<rect x="616.7" y="182" width="249.3" height="196" rx="10" fill="#fff" stroke="#306742" stroke-width="3"/>
+<text x="741.3333333333333" y="275.0" font-size="21" fill="#17233a" text-anchor="middle" >Cast iron · account for</text>
+<text x="741.3333333333333" y="303.0" font-size="21" fill="#17233a" text-anchor="middle" >graphite shape</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Comparison of phase, microconstituent and material class.</text>
+</g></svg>

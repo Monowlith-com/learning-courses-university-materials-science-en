@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Isothermal hold on a transformation diagram</title><desc id="desc">log₁₀ time (s). Temperature (°C). Start. Finish. 550 °C, 20 s. Synthetic teaching data</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Isothermal hold on a transformation diagram</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >328</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.7</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >411</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.4</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >494</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >2.1</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >576</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >2.8</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >659</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >3.5</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >742</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >log₁₀ time (s)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Temperature (°C)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="667.86,158.57 437.80,203.46 329.05,248.35 333.86,278.28 437.80,345.61 646.94,420.43"/>
+<circle cx="667.86" cy="158.57" r="4.5" fill="#145a88"/>
+<circle cx="437.80" cy="203.46" r="4.5" fill="#145a88"/>
+<circle cx="329.05" cy="248.35" r="4.5" fill="#145a88"/>
+<circle cx="333.86" cy="278.28" r="4.5" fill="#145a88"/>
+<circle cx="437.80" cy="345.61" r="4.5" fill="#145a88"/>
+<circle cx="646.94" cy="420.43" r="4.5" fill="#145a88"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Start</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="877.00,158.57 646.94,203.46 538.19,248.35 543.00,278.28 646.94,345.61 856.09,420.43"/>
+<circle cx="877.00" cy="158.57" r="4.5" fill="#a34224"/>
+<circle cx="646.94" cy="203.46" r="4.5" fill="#a34224"/>
+<circle cx="538.19" cy="248.35" r="4.5" fill="#a34224"/>
+<circle cx="543.00" cy="278.28" r="4.5" fill="#a34224"/>
+<circle cx="646.94" cy="345.61" r="4.5" fill="#a34224"/>
+<circle cx="856.09" cy="420.43" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Finish</text>
+<polyline fill="none" stroke="#306742" stroke-width="4" stroke-linejoin="round" stroke-dasharray="4 7" points="145.00,278.28 417.10,278.28"/>
+<circle cx="145.00" cy="278.28" r="4.5" fill="#306742"/>
+<circle cx="417.10" cy="278.28" r="4.5" fill="#306742"/>
+<line x1="640.00" y1="112.00" x2="670.00" y2="112.00" stroke="#306742" stroke-width="4" stroke-dasharray="4 7"/>
+<text x="676" y="117" font-size="16" fill="#17233a" text-anchor="start" >550 °C, 20 s</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Synthetic teaching data</text>
+</g></svg>

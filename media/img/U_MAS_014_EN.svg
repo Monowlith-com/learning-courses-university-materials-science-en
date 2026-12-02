@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Ideal limiting cases of composite stiffness</title><desc id="desc">Fiber volume fraction. Modulus (GPa). Uniform strain. Uniform stress. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Ideal limiting cases of composite stiffness</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−3.03</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.2</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >12.8</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.4</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >28.6</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.6</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >44.4</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.8</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >60.2</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >76</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Fiber volume fraction</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Modulus (GPa)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,417.16 163.30,413.89 172.45,410.61 181.60,407.34 190.75,404.07 199.90,400.79 209.05,397.52 218.20,394.25 227.35,390.97 236.50,387.70 245.65,384.43 254.80,381.15 263.95,377.88 273.10,374.61 282.25,371.33 291.40,368.06 300.55,364.79 309.70,361.51 318.85,358.24 328.00,354.97 337.15,351.69 346.30,348.42 355.45,345.15 364.60,341.87 373.75,338.60 382.90,335.33 392.05,332.05 401.20,328.78 410.35,325.51 419.50,322.23 428.65,318.96 437.80,315.69 446.95,312.41 456.10,309.14 465.25,305.87 474.40,302.59 483.55,299.32 492.70,296.05 501.85,292.77 511.00,289.50 520.15,286.23 529.30,282.95 538.45,279.68 547.60,276.41 556.75,273.13 565.90,269.86 575.05,266.59 584.20,263.31 593.35,260.04 602.50,256.77 611.65,253.49 620.80,250.22 629.95,246.95 639.10,243.67 648.25,240.40 657.40,237.13 666.55,233.85 675.70,230.58 684.85,227.31 694.00,224.03 703.15,220.76 712.30,217.49 721.45,214.21 730.60,210.94 739.75,207.67 748.90,204.39 758.05,201.12 767.20,197.85 776.35,194.57 785.50,191.30 794.65,188.03 803.80,184.75 812.95,181.48 822.10,178.21 831.25,174.93 840.40,171.66 849.55,168.39 858.70,165.11 867.85,161.84 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Uniform strain</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="145.00,420.43 154.15,420.29 163.30,420.14 172.45,420.00 181.60,419.84 190.75,419.69 199.90,419.53 209.05,419.36 218.20,419.19 227.35,419.02 236.50,418.84 245.65,418.66 254.80,418.47 263.95,418.27 273.10,418.07 282.25,417.87 291.40,417.66 300.55,417.44 309.70,417.21 318.85,416.98 328.00,416.74 337.15,416.50 346.30,416.24 355.45,415.98 364.60,415.71 373.75,415.43 382.90,415.14 392.05,414.84 401.20,414.53 410.35,414.20 419.50,413.87 428.65,413.52 437.80,413.16 446.95,412.78 456.10,412.39 465.25,411.98 474.40,411.56 483.55,411.12 492.70,410.66 501.85,410.18 511.00,409.67 520.15,409.14 529.30,408.59 538.45,408.01 547.60,407.40 556.75,406.76 565.90,406.08 575.05,405.37 584.20,404.61 593.35,403.82 602.50,402.97 611.65,402.08 620.80,401.13 629.95,400.11 639.10,399.03 648.25,397.87 657.40,396.63 666.55,395.29 675.70,393.85 684.85,392.29 694.00,390.60 703.15,388.76 712.30,386.75 721.45,384.54 730.60,382.11 739.75,379.42 748.90,376.42 758.05,373.06 767.20,369.26 776.35,364.95 785.50,360.00 794.65,354.27 803.80,347.54 812.95,339.55 822.10,329.88 831.25,317.96 840.40,302.90 849.55,283.27 858.70,256.59 867.85,218.28 877.00,158.57"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Uniform stress</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

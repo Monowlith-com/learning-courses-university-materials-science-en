@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Absorption in a uniform layer</title><desc id="desc">Thickness (µm). Relative intensity I/I₀. α = 15,000 m⁻¹. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Absorption in a uniform layer</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.0357</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >40</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.189</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >80</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.413</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >120</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.637</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >160</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.861</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >200</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.09</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Thickness (µm)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Relative intensity I/I₀</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 154.15,168.71 163.30,178.48 172.45,187.89 181.60,196.95 190.75,205.68 199.90,214.09 209.05,222.19 218.20,229.99 227.35,237.51 236.50,244.75 245.65,251.72 254.80,258.43 263.95,264.90 273.10,271.13 282.25,277.13 291.40,282.91 300.55,288.48 309.70,293.84 318.85,299.00 328.00,303.98 337.15,308.77 346.30,313.38 355.45,317.83 364.60,322.11 373.75,326.23 382.90,330.20 392.05,334.03 401.20,337.72 410.35,341.26 419.50,344.68 428.65,347.98 437.80,351.15 446.95,354.20 456.10,357.15 465.25,359.98 474.40,362.71 483.55,365.34 492.70,367.87 501.85,370.31 511.00,372.66 520.15,374.92 529.30,377.10 538.45,379.20 547.60,381.23 556.75,383.17 565.90,385.05 575.05,386.86 584.20,388.60 593.35,390.28 602.50,391.89 611.65,393.45 620.80,394.94 629.95,396.39 639.10,397.78 648.25,399.12 657.40,400.41 666.55,401.65 675.70,402.84 684.85,404.00 694.00,405.11 703.15,406.18 712.30,407.21 721.45,408.20 730.60,409.15 739.75,410.07 748.90,410.96 758.05,411.81 767.20,412.63 776.35,413.43 785.50,414.19 794.65,414.92 803.80,415.63 812.95,416.31 822.10,416.97 831.25,417.60 840.40,418.21 849.55,418.80 858.70,419.36 867.85,419.91 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >α = 15,000 m⁻¹</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

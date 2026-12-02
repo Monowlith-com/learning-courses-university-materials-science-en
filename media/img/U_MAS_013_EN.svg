@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Stress relaxation after a strain step</title><desc id="desc">Time (s). Stress (MPa). Maxwell model, τ = 30 s. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Stress relaxation after a strain step</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.102</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >20</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.353</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >40</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.808</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >60</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >1.26</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >80</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >1.72</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >100</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >2.17</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Time (s)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Stress (MPa)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 154.15,169.65 163.30,180.28 172.45,190.48 181.60,200.26 190.75,209.64 199.90,218.63 209.05,227.27 218.20,235.54 227.35,243.48 236.50,251.10 245.65,258.41 254.80,265.42 263.95,272.14 273.10,278.58 282.25,284.77 291.40,290.70 300.55,296.39 309.70,301.85 318.85,307.08 328.00,312.10 337.15,316.92 346.30,321.54 355.45,325.97 364.60,330.22 373.75,334.30 382.90,338.21 392.05,341.96 401.20,345.56 410.35,349.01 419.50,352.32 428.65,355.49 437.80,358.54 446.95,361.46 456.10,364.26 465.25,366.95 474.40,369.53 483.55,372.00 492.70,374.37 501.85,376.65 511.00,378.83 520.15,380.92 529.30,382.93 538.45,384.86 547.60,386.70 556.75,388.48 565.90,390.18 575.05,391.81 584.20,393.37 593.35,394.87 602.50,396.31 611.65,397.69 620.80,399.01 629.95,400.28 639.10,401.50 648.25,402.67 657.40,403.79 666.55,404.86 675.70,405.89 684.85,406.88 694.00,407.83 703.15,408.74 712.30,409.61 721.45,410.45 730.60,411.25 739.75,412.02 748.90,412.76 758.05,413.47 767.20,414.15 776.35,414.80 785.50,415.42 794.65,416.02 803.80,416.60 812.95,417.15 822.10,417.68 831.25,418.19 840.40,418.68 849.55,419.14 858.70,419.59 867.85,420.02 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Maxwell model, τ = 30 s</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

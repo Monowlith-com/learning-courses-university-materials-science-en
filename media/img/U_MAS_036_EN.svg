@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Idealized magnetization hysteresis</title><desc id="desc">Magnetic field H (normalized). Magnetization M (normalized). Increasing field. Decreasing field. Schematic · For comparison of mechanisms</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Idealized magnetization hysteresis</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−3</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−1.18</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−1.8</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >−0.708</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >−0.6</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >−0.236</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.6</text>
+<text x="133" y="264.59999999999997" font-size="18" fill="#17233a" text-anchor="end" >0.236</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.8</text>
+<text x="133" y="202.79999999999998" font-size="18" fill="#17233a" text-anchor="end" >0.708</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >3</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >1.18</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Magnetic field H (normalized)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Magnetization M (normalized)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,420.43 163.30,420.43 172.45,420.43 181.60,420.43 190.75,420.43 199.90,420.43 209.05,420.43 218.20,420.43 227.35,420.43 236.50,420.43 245.65,420.43 254.80,420.42 263.95,420.42 273.10,420.42 282.25,420.41 291.40,420.41 300.55,420.40 309.70,420.38 318.85,420.37 328.00,420.34 337.15,420.31 346.30,420.27 355.45,420.22 364.60,420.14 373.75,420.04 382.90,419.90 392.05,419.72 401.20,419.47 410.35,419.13 419.50,418.68 428.65,418.07 437.80,417.26 446.95,416.16 456.10,414.70 465.25,412.76 474.40,410.18 483.55,406.78 492.70,402.33 501.85,396.57 511.00,389.22 520.15,379.98 529.30,368.63 538.45,355.03 547.60,339.25 556.75,321.57 565.90,302.55 575.05,282.96 584.20,263.66 593.35,245.46 602.50,228.99 611.65,214.65 620.80,202.56 629.95,192.64 639.10,184.69 648.25,178.43 657.40,173.58 666.55,169.86 675.70,167.02 684.85,164.89 694.00,163.28 703.15,162.07 712.30,161.17 721.45,160.50 730.60,160.00 739.75,159.63 748.90,159.36 758.05,159.15 767.20,159.00 776.35,158.89 785.50,158.81 794.65,158.74 803.80,158.70 812.95,158.66 822.10,158.64 831.25,158.62 840.40,158.61 849.55,158.60 858.70,158.59 867.85,158.58 877.00,158.58"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Increasing field</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="145.00,420.42 154.15,420.42 163.30,420.41 172.45,420.40 181.60,420.39 190.75,420.38 199.90,420.36 209.05,420.34 218.20,420.30 227.35,420.26 236.50,420.19 245.65,420.11 254.80,420.00 263.95,419.85 273.10,419.64 282.25,419.37 291.40,419.00 300.55,418.50 309.70,417.83 318.85,416.93 328.00,415.72 337.15,414.11 346.30,411.98 355.45,409.14 364.60,405.42 373.75,400.57 382.90,394.31 392.05,386.36 401.20,376.44 410.35,364.35 419.50,350.01 428.65,333.54 437.80,315.34 446.95,296.04 456.10,276.45 465.25,257.43 474.40,239.75 483.55,223.97 492.70,210.37 501.85,199.02 511.00,189.78 520.15,182.43 529.30,176.67 538.45,172.22 547.60,168.82 556.75,166.24 565.90,164.30 575.05,162.84 584.20,161.74 593.35,160.93 602.50,160.32 611.65,159.87 620.80,159.53 629.95,159.28 639.10,159.10 648.25,158.96 657.40,158.86 666.55,158.78 675.70,158.73 684.85,158.69 694.00,158.66 703.15,158.63 712.30,158.62 721.45,158.60 730.60,158.59 739.75,158.59 748.90,158.58 758.05,158.58 767.20,158.58 776.35,158.57 785.50,158.57 794.65,158.57 803.80,158.57 812.95,158.57 822.10,158.57 831.25,158.57 840.40,158.57 849.55,158.57 858.70,158.57 867.85,158.57 877.00,158.57"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Decreasing field</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Schematic · For comparison of mechanisms</text>
+</g></svg>

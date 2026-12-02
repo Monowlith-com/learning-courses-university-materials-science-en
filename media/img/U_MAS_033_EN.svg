@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Langmuir coverage</title><desc id="desc">Pressure (kPa). Fractional coverage θ. K = 0.20 kPa⁻¹. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Langmuir coverage</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−0.075</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >5</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >0.122</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >10</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.318</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >15</text>
+<text x="133" y="264.6" font-size="18" fill="#17233a" text-anchor="end" >0.515</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >20</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >0.712</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >25</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >0.908</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Pressure (kPa)</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Fractional coverage θ</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,420.43 154.15,401.95 163.30,385.52 172.45,370.82 181.60,357.58 190.75,345.61 199.90,334.73 209.05,324.79 218.20,315.69 227.35,307.31 236.50,299.57 245.65,292.41 254.80,285.76 263.95,279.57 273.10,273.79 282.25,268.38 291.40,263.31 300.55,258.55 309.70,254.07 318.85,249.85 328.00,245.86 337.15,242.08 346.30,238.51 355.45,235.11 364.60,231.89 373.75,228.82 382.90,225.90 392.05,223.12 401.20,220.46 410.35,217.92 419.50,215.49 428.65,213.17 437.80,210.94 446.95,208.80 456.10,206.75 465.25,204.78 474.40,202.88 483.55,201.06 492.70,199.30 501.85,197.61 511.00,195.98 520.15,194.40 529.30,192.88 538.45,191.41 547.60,189.99 556.75,188.62 565.90,187.29 575.05,186.00 584.20,184.75 593.35,183.55 602.50,182.37 611.65,181.24 620.80,180.13 629.95,179.06 639.10,178.02 648.25,177.01 657.40,176.03 666.55,175.07 675.70,174.14 684.85,173.23 694.00,172.35 703.15,171.49 712.30,170.65 721.45,169.84 730.60,169.04 739.75,168.27 748.90,167.51 758.05,166.77 767.20,166.05 776.35,165.35 785.50,164.66 794.65,163.99 803.80,163.33 812.95,162.69 822.10,162.06 831.25,161.45 840.40,160.84 849.55,160.26 858.70,159.68 867.85,159.12 877.00,158.57"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >K = 0.20 kPa⁻¹</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

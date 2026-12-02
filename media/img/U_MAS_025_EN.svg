@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Replication and shared uncertainty</title><desc id="desc">Independent specimens n. Standard uncertainty (MPa). Sampling component of mean. Shared calibration (example). Combined model value. Calculated from the lesson model</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Replication and shared uncertainty</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >0.751</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.4" y="468" font-size="18" fill="#17233a" text-anchor="middle" >5.8</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >1.93</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.8" y="468" font-size="18" fill="#17233a" text-anchor="middle" >10.6</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >3.1</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2" y="468" font-size="18" fill="#17233a" text-anchor="middle" >15.4</text>
+<text x="133" y="264.59999999999997" font-size="18" fill="#17233a" text-anchor="end" >4.28</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >20.2</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >5.46</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >25</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >6.63</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Independent specimens n</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Standard uncertainty (MPa)</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,168.27 154.15,207.02 163.30,234.28 172.45,254.80 181.60,270.96 190.75,284.12 199.90,295.10 209.05,304.45 218.20,312.53 227.35,319.61 236.50,325.87 245.65,331.47 254.80,336.51 263.95,341.08 273.10,345.25 282.25,349.07 291.40,352.59 300.55,355.85 309.70,358.88 318.85,361.70 328.00,364.34 337.15,366.81 346.30,369.14 355.45,371.33 364.60,373.40 373.75,375.36 382.90,377.22 392.05,378.98 401.20,380.66 410.35,382.27 419.50,383.80 428.65,385.26 437.80,386.66 446.95,388.00 456.10,389.29 465.25,390.52 474.40,391.71 483.55,392.86 492.70,393.96 501.85,395.02 511.00,396.05 520.15,397.04 529.30,398.00 538.45,398.93 547.60,399.83 556.75,400.70 565.90,401.54 575.05,402.36 584.20,403.15 593.35,403.92 602.50,404.67 611.65,405.40 620.80,406.11 629.95,406.80 639.10,407.47 648.25,408.12 657.40,408.76 666.55,409.38 675.70,409.99 684.85,410.58 694.00,411.16 703.15,411.72 712.30,412.28 721.45,412.81 730.60,413.34 739.75,413.86 748.90,414.36 758.05,414.85 767.20,415.34 776.35,415.81 785.50,416.27 794.65,416.72 803.80,417.17 812.95,417.61 822.10,418.03 831.25,418.45 840.40,418.86 849.55,419.27 858.70,419.66 867.85,420.05 877.00,420.43"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="13" fill="#17233a" text-anchor="start" >Sampling component of mean</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="145.00,404.67 877.00,404.67"/>
+<circle cx="145.00" cy="404.67" r="4.5" fill="#a34224"/>
+<circle cx="877.00" cy="404.67" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="14" fill="#17233a" text-anchor="start" >Shared calibration (example)</text>
+<polyline fill="none" stroke="#306742" stroke-width="4" stroke-linejoin="round" stroke-dasharray="4 7" points="145.00,158.57 154.15,196.01 163.30,222.12 172.45,241.60 181.60,256.82 190.75,269.11 199.90,279.28 209.05,287.87 218.20,295.24 227.35,301.64 236.50,307.27 245.65,312.26 254.80,316.71 263.95,320.73 273.10,324.36 282.25,327.67 291.40,330.70 300.55,333.48 309.70,336.05 318.85,338.43 328.00,340.63 337.15,342.69 346.30,344.61 355.45,346.41 364.60,348.10 373.75,349.69 382.90,351.19 392.05,352.60 401.20,353.94 410.35,355.21 419.50,356.41 428.65,357.55 437.80,358.64 446.95,359.68 456.10,360.67 465.25,361.62 474.40,362.52 483.55,363.39 492.70,364.22 501.85,365.01 511.00,365.78 520.15,366.51 529.30,367.22 538.45,367.90 547.60,368.55 556.75,369.19 565.90,369.79 575.05,370.38 584.20,370.95 593.35,371.50 602.50,372.03 611.65,372.55 620.80,373.04 629.95,373.53 639.10,373.99 648.25,374.45 657.40,374.89 666.55,375.31 675.70,375.73 684.85,376.13 694.00,376.52 703.15,376.90 712.30,377.27 721.45,377.63 730.60,377.98 739.75,378.32 748.90,378.66 758.05,378.98 767.20,379.30 776.35,379.61 785.50,379.91 794.65,380.20 803.80,380.49 812.95,380.77 822.10,381.04 831.25,381.31 840.40,381.57 849.55,381.83 858.70,382.08 867.85,382.32 877.00,382.56"/>
+<line x1="640.00" y1="112.00" x2="670.00" y2="112.00" stroke="#306742" stroke-width="4" stroke-dasharray="4 7"/>
+<text x="676" y="117" font-size="16" fill="#17233a" text-anchor="start" >Combined model value</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Calculated from the lesson model</text>
+</g></svg>

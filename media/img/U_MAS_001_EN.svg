@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Bond length and restoring force</title><desc id="desc">Separation r/r₀. Energy U/U₀. Pair potential. Equilibrium r₀. Schematic · For comparison of mechanisms</desc>
+<g font-family="DejaVu Sans, sans-serif"><rect width="960" height="600" fill="#fff"/>
+<text x="45" y="56" font-size="34" fill="#17233a" text-anchor="start" >Bond length and restoring force</text>
+<line x1="45.00" y1="78.00" x2="915.00" y2="78.00" stroke="#cdd4dd" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<text x="145.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >0.84</text>
+<text x="133" y="450.0" font-size="18" fill="#17233a" text-anchor="end" >−1.31</text>
+<line x1="291.40" y1="135.00" x2="291.40" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="382.20" x2="877.00" y2="382.20" stroke="#dce1e8" stroke-width="1" />
+<text x="291.40000000000003" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.02</text>
+<text x="133" y="388.2" font-size="18" fill="#17233a" text-anchor="end" >−0.502</text>
+<line x1="437.80" y1="135.00" x2="437.80" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="320.40" x2="877.00" y2="320.40" stroke="#dce1e8" stroke-width="1" />
+<text x="437.79999999999995" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.2</text>
+<text x="133" y="326.4" font-size="18" fill="#17233a" text-anchor="end" >0.303</text>
+<line x1="584.20" y1="135.00" x2="584.20" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="258.60" x2="877.00" y2="258.60" stroke="#dce1e8" stroke-width="1" />
+<text x="584.2000000000002" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.39</text>
+<text x="133" y="264.59999999999997" font-size="18" fill="#17233a" text-anchor="end" >1.11</text>
+<line x1="730.60" y1="135.00" x2="730.60" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="196.80" x2="877.00" y2="196.80" stroke="#dce1e8" stroke-width="1" />
+<text x="730.6" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.57</text>
+<text x="133" y="202.8" font-size="18" fill="#17233a" text-anchor="end" >1.91</text>
+<line x1="877.00" y1="135.00" x2="877.00" y2="444.00" stroke="#dce1e8" stroke-width="1" />
+<line x1="145.00" y1="135.00" x2="877.00" y2="135.00" stroke="#dce1e8" stroke-width="1" />
+<text x="877.0" y="468" font-size="18" fill="#17233a" text-anchor="middle" >1.75</text>
+<text x="133" y="141.0" font-size="18" fill="#17233a" text-anchor="end" >2.72</text>
+<line x1="145.00" y1="444.00" x2="877.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<line x1="145.00" y1="135.00" x2="145.00" y2="444.00" stroke="#17233a" stroke-width="2" />
+<text x="511.0" y="497" font-size="21" fill="#17233a" text-anchor="middle" >Separation r/r₀</text>
+<text x="47" y="289.5" font-size="21" fill="#17233a" text-anchor="middle" transform="rotate(-90 47 289.5)">Energy U/U₀</text>
+<polyline fill="none" stroke="#145a88" stroke-width="4" stroke-linejoin="round"  points="145.00,158.57 154.15,217.42 163.30,264.52 172.45,302.05 181.60,331.80 190.75,355.24 199.90,373.54 209.05,387.66 218.20,398.40 227.35,406.38 236.50,412.14 245.65,416.11 254.80,418.63 263.95,419.99 273.10,420.43 282.25,420.14 291.40,419.28 300.55,417.98 309.70,416.33 318.85,414.44 328.00,412.36 337.15,410.15 346.30,407.86 355.45,405.53 364.60,403.18 373.75,400.84 382.90,398.53 392.05,396.25 401.20,394.03 410.35,391.86 419.50,389.77 428.65,387.74 437.80,385.78 446.95,383.90 456.10,382.09 465.25,380.35 474.40,378.69 483.55,377.10 492.70,375.58 501.85,374.13 511.00,372.75 520.15,371.43 529.30,370.17 538.45,368.97 547.60,367.83 556.75,366.74 565.90,365.70 575.05,364.71 584.20,363.77 593.35,362.88 602.50,362.03 611.65,361.22 620.80,360.45 629.95,359.71 639.10,359.02 648.25,358.35 657.40,357.72 666.55,357.11 675.70,356.54 684.85,355.99 694.00,355.47 703.15,354.98 712.30,354.50 721.45,354.05 730.60,353.62 739.75,353.21 748.90,352.82 758.05,352.45 767.20,352.09 776.35,351.76 785.50,351.43 794.65,351.12 803.80,350.83 812.95,350.54 822.10,350.28 831.25,350.02 840.40,349.77 849.55,349.54 858.70,349.31 867.85,349.10 877.00,348.89"/>
+<line x1="148.00" y1="112.00" x2="178.00" y2="112.00" stroke="#145a88" stroke-width="4" />
+<text x="184" y="117" font-size="16" fill="#17233a" text-anchor="start" >Pair potential</text>
+<polyline fill="none" stroke="#a34224" stroke-width="4" stroke-linejoin="round" stroke-dasharray="12 8" points="273.70,420.43 273.70,326.74"/>
+<circle cx="273.70" cy="420.43" r="4.5" fill="#a34224"/>
+<circle cx="273.70" cy="326.74" r="4.5" fill="#a34224"/>
+<line x1="394.00" y1="112.00" x2="424.00" y2="112.00" stroke="#a34224" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="430" y="117" font-size="16" fill="#17233a" text-anchor="start" >Equilibrium r₀</text>
+<line x1="45.00" y1="525.00" x2="915.00" y2="525.00" stroke="#cdd4dd" stroke-width="2" />
+<text x="45" y="562" font-size="19" fill="#17233a" text-anchor="start" >Schematic · For comparison of mechanisms</text>
+</g></svg>
